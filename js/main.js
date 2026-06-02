@@ -24,7 +24,7 @@
   }
 
   const sections = document.querySelectorAll(
-    ".section .container, .hero-inner, .card, .timeline-item, .exp-item"
+    ".section .container, .hero-inner, .hero-portrait, .card, .timeline-item, .exp-item"
   );
 
   sections.forEach((el) => el.classList.add("reveal"));
