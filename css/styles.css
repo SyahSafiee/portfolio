@@ -875,14 +875,6 @@ a:hover {
   word-break: break-word;
 }
 
-.reference {
-  font-size: 0.85rem;
-  color: var(--text-muted);
-  max-width: 40rem;
-  margin: 0 auto;
-  line-height: 1.6;
-}
-
 /* Footer */
 .site-footer {
   padding: 2rem 0;
